@@ -6,24 +6,25 @@ Orwell: Ignorance is Strength 简体中文汉化
 本项目使用 ChatGPT / Codex 辅助翻译与技术实现，最终内容由人工审核校对并完成实机测试。
 最新版本请前往 Releases 下载。
 
-## 安装
+## 安装（推荐：自动定位版）
 
-1. 下载 `Orwell-ZH-1.0.1.zip` ，解压后双击运行 `Orwell-ZH-1.0.1-Delta.exe`
-3. 选择 `1 安装汉化`
-4. 选择/粘贴游戏目录，即包含 `Ignorance.exe` 的文件夹
-（Steam 中右键游戏 → 管理 → 浏览本地文件，即可找到游戏目录。）
+1. 下载 [Orwell-ZH-1.0.1-Delta.exe](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/download/v1.0.1/Orwell-ZH-1.0.1-Delta.exe)，无需解压。
+2. 关闭游戏，双击运行补丁器，它会自动定位 Steam 游戏安装目录。如果未找到游戏或存在多个安装位置，可按提示选择或输入目录。
+3. 选择 `1 安装汉化`，等待安装完成。
 
-安装完成后进入游戏，语言选择 **English** 即可。
+游戏本体安装时选择 **English**。安装器会自动校验和备份原版文件；已安装相同汉化时无需重复安装。
 
-## 还原原版
+## 卸载补丁
 
-1. 关闭游戏，重新运行补丁器
-2. 选择 `2 恢复原版`
-3. 选择游戏目录
-4. 选择安装汉化时生成的备份目录
+1. 关闭游戏，重新运行补丁器。
+2. 选择 `2 卸载补丁`。程序会自动查找有效原版备份，完成还原并核验成功后，清理本次使用的自动备份。手动备份及其他备份保留。
 
-备份默认保存在游戏目录旁的：
+备份默认保存在游戏目录旁的 `Orwell-ZH-Backups`。安装期间请勿删除备份。
 
-`Orwell-ZH-Backups`
+`3 汉化使用说明` 可查看使用提示。安装器为 Windows 单文件离线差分补丁，不包含完整游戏；需自行拥有并安装游戏本体。
 
-**请勿在确认不需要还原前删除该文件夹。**
+## 版本说明
+
+本次仅更新安装器，汉化内容仍为 v1.0.1。原有手动版 ZIP 和下载记录保留在 [Releases](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/tag/v1.0.1)。
+
+第三方许可证已随安装器附带，可在命令行运行 `Orwell-ZH-1.0.1-Delta.exe --licenses` 查看。
