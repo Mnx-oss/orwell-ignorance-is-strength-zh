@@ -8,7 +8,7 @@ Orwell: Ignorance is Strength 简体中文汉化
 
 ## 安装
 
-1. 下载 [Orwell-ZH-1.0.1-Delta.exe](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/download/v1.0.1/Orwell-ZH-1.0.1-Delta.exe)，双击打开。
+1. 下载 [Orwell-ZH-1.0.1-Delta.exe](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/download/v1.0.1-r2/Orwell-ZH-1.0.1-Delta.exe)，双击打开。
 2. 补丁器会自动定位 Steam 游戏安装目录。如果未找到游戏或存在多个安装位置，可按提示选择或输入目录。
 3. 安装汉化前请关闭游戏，选择 `1 安装汉化`，等待安装完成。
 
@@ -25,6 +25,6 @@ Orwell: Ignorance is Strength 简体中文汉化
 
 ## 版本说明
 
-本次仅更新安装器，汉化内容仍为 v1.0.1。原有手动版 ZIP 和下载记录保留在 [Releases](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/tag/v1.0.1)。
+新版安装器为 v1.0.1-r2，汉化内容仍为 v1.0.1。原有手动版 ZIP 保留在 [旧版 Release](https://github.com/Mnx-oss/orwell-ignorance-is-strength-zh/releases/tag/v1.0.1)。
 
 第三方许可证已随安装器附带，可在命令行运行 `Orwell-ZH-1.0.1-Delta.exe --licenses` 查看。
